@@ -98,5 +98,5 @@ labex-scraper/
 ## Notes
 
 - This scraper is for personal use only to organize your own purchased LabEx content
-- Linux projects are scraped but excluded from the schedule by default — easy to add back later
+- Linux projects are scraped but excluded from the schedule by default
 - The schedule starts May 17, 2026 and runs for 85 days (one project per category per day)
